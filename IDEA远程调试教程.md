@@ -11,7 +11,7 @@
 可以备份一个debug的配置文件，专门用于debug
 ## 使用特定JVM参数运行服务端代码
 ```
-nohup java -jar -Xdebug -Xrunjdwp:transport=dt_socket,suspend=n,server=y,address=5005 -Dspring.config.location=/home/fdse/codeWisdom/service/issue/debug/application-issue.properties issue-service-0.0.1-SNAPSHOT.jar > issue-debug.log 2>&1 &
+nohup java -jar -Xdebug -Xrunjdwp:transport=dt_socket,suspend=n,server=y,address=5005 -Dspring.config.location=/home/fdse/codeWisdom/service/issue/debug/application-issue.properties /home/fdse/codeWisdom/service/issue/debug/issue-service-0.0.1-SNAPSHOT.jar > issue-debug.log 2>&1 &
 ```
 # 在本地idea上打断点并启动debug
 本地的代码需要和服务器上的代码一致
